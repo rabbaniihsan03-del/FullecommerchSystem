@@ -1,0 +1,215 @@
+export const products = [
+  {
+    id: 1,
+    name: "Essential Oversized Tee",
+    category: "T-Shirts",
+    price: 45,
+    originalPrice: 60,
+    image: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&h=800&fit=crop",
+    hoverImage: "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=600&h=800&fit=crop",
+    badge: "BESTSELLER",
+    colors: ["#000000", "#FFFFFF", "#C4B5A3"],
+    sizes: ["XS", "S", "M", "L", "XL"],
+  },
+  {
+    id: 2,
+    name: "Premium Heavyweight Hoodie",
+    category: "Hoodie",
+    price: 120,
+    image: "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&h=800&fit=crop",
+    hoverImage: "https://images.unsplash.com/photo-1578768079052-aa76e52ff62e?w=600&h=800&fit=crop",
+    badge: "NEW",
+    colors: ["#1a1a1a", "#4a4a4a", "#8B7355"],
+    sizes: ["S", "M", "L", "XL"],
+  },
+  {
+    id: 3,
+    name: "Relaxed Cargo Pants",
+    category: "Pants",
+    price: 95,
+    image: "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=600&h=800&fit=crop",
+    hoverImage: "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=600&h=800&fit=crop",
+    badge: "LIMITED",
+    colors: ["#2d2d2d", "#5c5c5c", "#C4B5A3"],
+    sizes: ["28", "30", "32", "34", "36"],
+  },
+  {
+    id: 4,
+    name: "Minimal Coach Jacket",
+    category: "Jacket",
+    price: 180,
+    image: "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&h=800&fit=crop",
+    hoverImage: "https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=600&h=800&fit=crop",
+    colors: ["#000000", "#1a1a1a"],
+    sizes: ["S", "M", "L", "XL"],
+  },
+  {
+    id: 5,
+    name: "Structured Cap",
+    category: "Accessories",
+    price: 35,
+    image: "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=600&h=800&fit=crop",
+    hoverImage: "https://images.unsplash.com/photo-1534215754734-18e55d13e346?w=600&h=800&fit=crop",
+    badge: "NEW",
+    colors: ["#000000", "#FFFFFF", "#8B7355"],
+    sizes: ["ONE SIZE"],
+  },
+  {
+    id: 6,
+    name: "Classic Crewneck Sweat",
+    category: "Hoodie",
+    price: 85,
+    image: "https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600&h=800&fit=crop",
+    hoverImage: "https://images.unsplash.com/photo-1618354691438-25bc04584c23?w=600&h=800&fit=crop",
+    colors: ["#1a1a1a", "#4a4a4a", "#C4B5A3", "#FFFFFF"],
+    sizes: ["XS", "S", "M", "L", "XL"],
+  },
+  {
+    id: 7,
+    name: "Slim Fit Chinos",
+    category: "Pants",
+    price: 75,
+    image: "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=600&h=800&fit=crop",
+    hoverImage: "https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&h=800&fit=crop",
+    colors: ["#2d2d2d", "#C4B5A3", "#5c5c5c"],
+    sizes: ["28", "30", "32", "34", "36"],
+  },
+  {
+    id: 8,
+    name: "Graphic Print Tee",
+    category: "T-Shirts",
+    price: 55,
+    originalPrice: 70,
+    image: "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600&h=800&fit=crop",
+    hoverImage: "https://images.unsplash.com/photo-1562157873-818bc0726f68?w=600&h=800&fit=crop",
+    badge: "BESTSELLER",
+    colors: ["#000000", "#FFFFFF"],
+    sizes: ["XS", "S", "M", "L", "XL", "XXL"],
+  },
+];
+
+export const categories = [
+  {
+    id: 1,
+    name: "T-Shirts",
+    image: "https://images.unsplash.com/photo-1562157873-818bc0726f68?w=600&h=800&fit=crop",
+    count: 24,
+  },
+  {
+    id: 2,
+    name: "Hoodies",
+    image: "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600&h=800&fit=crop",
+    count: 18,
+  },
+  {
+    id: 3,
+    name: "Pants",
+    image: "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=600&h=800&fit=crop",
+    count: 15,
+  },
+  {
+    id: 4,
+    name: "Jackets",
+    image: "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600&h=800&fit=crop",
+    count: 12,
+  },
+  {
+    id: 5,
+    name: "Accessories",
+    image: "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=600&h=800&fit=crop",
+    count: 30,
+  },
+];
+
+export const lookbookImages = [
+  {
+    id: 1,
+    image: "https://images.unsplash.com/photo-1617137968427-85924c800a22?w=800&h=1000&fit=crop",
+    title: "Street Culture",
+  },
+  {
+    id: 2,
+    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&h=600&fit=crop",
+    title: "Urban Essentials",
+  },
+  {
+    id: 3,
+    image: "https://images.unsplash.com/photo-1506634572416-48cdfe530110?w=600&h=800&fit=crop",
+    title: "Minimal Aesthetic",
+  },
+  {
+    id: 4,
+    image: "https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?w=800&h=1000&fit=crop",
+    title: "Modern Classic",
+  },
+  {
+    id: 5,
+    image: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&h=900&fit=crop",
+    title: "Editorial Look",
+  },
+  {
+    id: 6,
+    image: "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=800&h=600&fit=crop",
+    title: "Premium Layers",
+  },
+];
+
+export const testimonials = [
+  {
+    id: 1,
+    name: "Alex M.",
+    location: "Jakarta",
+    text: "The quality exceeded my expectations. The fabric feels premium and the fit is exactly what I was looking for. Definitely my new go-to brand.",
+    rating: 5,
+    product: "Essential Oversized Tee",
+  },
+  {
+    id: 2,
+    name: "Sarah K.",
+    location: "Bandung",
+    text: "Finally found a brand that understands minimalist fashion. Clean designs, sustainable approach, and amazing customer service.",
+    rating: 5,
+    product: "Premium Heavyweight Hoodie",
+  },
+  {
+    id: 3,
+    name: "David R.",
+    location: "Surabaya",
+    text: "The attention to detail is incredible. From the stitching to the packaging, everything screams quality. Worth every penny.",
+    rating: 5,
+    product: "Minimal Coach Jacket",
+  },
+];
+
+export const instagramPosts = [
+  {
+    id: 1,
+    image: "https://images.unsplash.com/photo-1617137968427-85924c800a22?w=400&h=400&fit=crop",
+    likes: 2340,
+  },
+  {
+    id: 2,
+    image: "https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?w=400&h=400&fit=crop",
+    likes: 1890,
+  },
+  {
+    id: 3,
+    image: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=400&h=400&fit=crop",
+    likes: 3210,
+  },
+  {
+    id: 4,
+    image: "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=400&h=400&fit=crop",
+    likes: 2780,
+  },
+  {
+    id: 5,
+    image: "https://images.unsplash.com/photo-1506634572416-48cdfe530110?w=400&h=400&fit=crop",
+    likes: 1560,
+  },
+  {
+    id: 6,
+    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop",
+    likes: 2100,
+  },
+];
