@@ -129,13 +129,13 @@ export function Footer() {
             <h3 className="text-sm font-medium tracking-wide mb-4 sm:mb-6">CONTACT</h3>
             <ul className="space-y-2 sm:space-y-3 text-sm text-primary-foreground/70">
               <li>
-                <a href="mailto:hello@atelier.id" className="hover:text-primary-foreground transition-colors">
-                  hello@atelier.id
+                <a href="mailto:rabbdevstudio@gmail.com" className="hover:text-primary-foreground transition-colors">
+                  rabbdevstudio@gmail.com
                 </a>
               </li>
               <li>
                 <a href="tel:+6281234567890" className="hover:text-primary-foreground transition-colors">
-                  +62 812 3456 7890
+                  +62 815 6479 5908
                 </a>
               </li>
               <li className="pt-2">
@@ -154,7 +154,7 @@ export function Footer() {
           <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
             {/* Copyright */}
             <p className="text-xs text-primary-foreground/50 text-center sm:text-left">
-              © 2024 Atelier. All rights reserved.
+              © 2026 rabbdev. All rights reserved.
             </p>
 
             {/* Payment Methods */}
